@@ -104,3 +104,8 @@ Database tables and the admin account are created automatically on the first run
 
 - `.env`, the database file (`case.db`), log files, and cached `file_id` JSON files are never committed to git.
 - The bot token, admin ID, and group links are strictly loaded from `.env`.
+
+---
+Built by [Hassan Kambakhsh](https://github.com/JangjooProgrammer) at [Jangjoo Labs](https://t.me/JangjooLabs) — one practical AI build every week, taught in Persian on [YouTube](https://www.youtube.com/@JangjooLabs).
+
+
